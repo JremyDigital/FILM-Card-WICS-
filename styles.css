@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Six+Caps&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap");
+
+:root {
+    /* colors */
+    --bgColor: hsl(240, 3%, 8%);
+    --textColor: hsl(240, 21%, 95%);
+    --accentColor: hsl(63, 83%, 61%);
+    --textColor2: hsl(240, 10%, 84%);
+    --cardColor: hsl(240, 11%, 13%);
+
+    /* spacing */
+    --p1: 1em;
+    --p2: 2em;
+    --p3: 3em;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "TikTok Sans", sans-serif;
+}
+
+body {
+    color: var(--textColor);
+    background: var(--bgColor);
+    height: 100vh;
+}
+
+a,
+h3,
+p,
+span {
+    letter-spacing: -0.25px;
+}
+
+h1#title {
+    font-family: "Six Caps", sans-serif;
+    font-size: clamp(4rem, 90%, 5rem);
+    text-transform: uppercase;
+    margin-top: auto;
+}
+
+h3#director {
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    color: var(--accentColor);
+    font-size: 1rem;
+}
+
+p#summary {
+    max-width: 65ch;
+    margin-top: var(--p2);
+    line-height: 1.5;
+}
+
+footer a {
+    color: var(--accentColor);
+}
+
+#film-card {
+    background:
+        linear-gradient(to top right, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.5) 45%, transparent 75%),
+        url("./images/WICS.jpg");
+    background-size: cover;
+    padding: var(--p2);
+    height: clamp(400px, 80%, 700px);
+    max-width: 600px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+#app {
+    height: 100%;
+    width: 100%;
+    padding: var(--p1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+}
